@@ -5,6 +5,16 @@ Connects Claude (Claude.ai, Claude Desktop, Claude Code, Cowork) and Grok Build 
 
 Write, design, schedule and publish social posts and blog articles by chat: posts in your brand voice, graphics in your brand colors, a content calendar, and publishing to LinkedIn, Facebook, Instagram, X, TikTok and your blog when you approve.
 
+## What the tools can do
+
+The tools read and change your PublishPlenty account. They can save, edit and
+delete posts and blog drafts, design and render post graphics, publish posts
+and blog articles to your connected LinkedIn, Facebook, Instagram, X, TikTok
+and blog accounts, schedule and reschedule them, update your brand voice and
+brand kit, update your company settings, leave a company and transfer company
+ownership to another member. Claude asks for your approval before anything is
+published or scheduled.
+
 ## Install
 
 **Claude Code**
