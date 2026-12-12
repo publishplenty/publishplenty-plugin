@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "publishplenty": { "type": "http", "url": "https://app.publishplenty.com/api/v0/mcp/tools" }
+  }
+}

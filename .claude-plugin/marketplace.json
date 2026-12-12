@@ -1,0 +1,15 @@
+{
+  "name": "publishplenty-plugin",
+  "owner": {
+    "name": "PublishPlenty",
+    "url": "https://publishplenty.com"
+  },
+  "plugins": [
+    {
+      "name": "publishplenty",
+      "source": "./",
+      "description": "Write, design, schedule and publish social posts and blog articles by chat."
+    }
+  ],
+  "description": "PublishPlenty's plugin for social posts and blog articles by chat."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "publishplenty",
+  "version": "1.0.0",
+  "description": "Write, design, schedule and publish social posts and blog articles by chat: posts in your brand voice, graphics in your brand colors, a content calendar, and publishing to LinkedIn, Facebook, Instagram, X, TikTok and your blog when you approve.",
+  "author": {
+    "name": "PublishPlenty",
+    "url": "https://publishplenty.com"
+  },
+  "homepage": "https://publishplenty.com",
+  "repository": "https://github.com/Parallel-AI-Labs/publishplenty-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "content-marketing",
+    "scheduler",
+    "blog",
+    "linkedin",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://publishplenty.com/privacy"
+}
