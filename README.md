@@ -20,14 +20,14 @@ published or scheduled.
 **Claude Code**
 
 ```
-/plugin marketplace add Parallel-AI-Labs/publishplenty-plugin
+/plugin marketplace add publishplenty/publishplenty-plugin
 /plugin install publishplenty@publishplenty-plugin
 ```
 
 **Gemini CLI**
 
 ```
-gemini extensions install https://github.com/Parallel-AI-Labs/publishplenty-plugin
+gemini extensions install https://github.com/publishplenty/publishplenty-plugin
 ```
 
 **Claude.ai / Desktop / Grok (grok.com):** add a custom connector with this URL:
