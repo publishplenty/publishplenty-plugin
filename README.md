@@ -24,6 +24,12 @@ published or scheduled.
 /plugin install publishplenty@publishplenty-plugin
 ```
 
+**Gemini CLI**
+
+```
+gemini extensions install https://github.com/Parallel-AI-Labs/publishplenty-plugin
+```
+
 **Claude.ai / Desktop / Grok (grok.com):** add a custom connector with this URL:
 
 ```

@@ -1,0 +1,11 @@
+{
+  "name": "publishplenty",
+  "version": "1.0.0",
+  "description": "Write, design, schedule and publish social posts and blog articles by chat: posts in your brand voice, graphics in your brand colors, a content calendar, and publishing to LinkedIn, Facebook, Instagram, X, TikTok and your blog when you approve.",
+  "mcpServers": {
+    "publishplenty": {
+      "httpUrl": "https://app.publishplenty.com/api/v0/mcp/tools"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
